@@ -1,6 +1,5 @@
 import { cspellConfig } from '@kitschpatrol/cspell-config'
 
 export default cspellConfig({
-	ignorePaths: ['**/changelog.md'],
-	words: ['chagent', 'ebedf', 'linktext'],
+	words: ['ebedf', 'linktext'],
 })

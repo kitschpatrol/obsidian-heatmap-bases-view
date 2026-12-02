@@ -63,7 +63,7 @@ function createTab(colorSchemes: ColorSchemeItem[]) {
 		saveSettings: vi.fn<() => Promise<void>>().mockResolvedValue(),
 		settings: { colorSchemes, showHexColorInTooltip: false },
 	}
-	const tab = new HeatmapSettingTab({} as App, plugin as unknown as HeatmapPlugin)
+	const tab = new HeatmapSettingTab({} as unknown as App, plugin as unknown as HeatmapPlugin)
 	const update = vi.spyOn(tab, 'update')
 	return { plugin, tab, update }
 }

@@ -2,11 +2,10 @@ import { eslintConfig } from '@kitschpatrol/eslint-config'
 
 export default eslintConfig(
 	{
-		ignores: ['examples/Heatmap Demo Vault/**', '**/changelog.md'],
+		ignores: ['examples/Heatmap Demo Vault/**'],
 		ts: {
 			overrides: {
 				'jsdoc/require-jsdoc': 'off',
-				'no-new': 'off',
 				// Date loops advance mutable Date objects rather than reassigning them.
 				'no-unmodified-loop-condition': 'off',
 				'perfectionist/sort-classes': 'off',
@@ -39,14 +38,11 @@ export default eslintConfig(
 	{
 		files: ['**/*.test.ts', 'test/mocks/**/*.ts'],
 		rules: {
-			'ts/consistent-type-assertions': 'off',
 			'ts/naming-convention': 'off',
 			// Test doubles implement only the parts of Obsidian used by each test.
 			'ts/no-explicit-any': 'off',
-			'ts/no-unsafe-argument': 'off',
 			'ts/no-unsafe-assignment': 'off',
 			'ts/no-unsafe-member-access': 'off',
-			'unicorn/consistent-function-scoping': 'off',
 		},
 	},
 	{
