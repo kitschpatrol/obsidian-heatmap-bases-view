@@ -254,11 +254,7 @@ export function renderHeatmap(
 	container.style.setProperty('--cell-size', `${CELL_SIZE_VALUES[cellSize]}px`)
 
 	// Apply theme class
-	if (isDarkMode()) {
-		container.classList.add('heatmap--dark')
-	} else {
-		container.classList.add('heatmap--light')
-	}
+	container.classList.add(isDarkMode() ? 'heatmap--dark' : 'heatmap--light')
 
 	// Create scroll wrapper
 	const scrollWrapper = document.createElement('div')

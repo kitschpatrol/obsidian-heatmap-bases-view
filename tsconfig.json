@@ -4,6 +4,7 @@
 		"target": "es2018",
 		"lib": ["es2024", "DOM"],
 		"types": ["node"],
+		// Explicit despite the TypeScript 6 default: esbuild reads it to emit "use strict" in the bundle.
 		"strict": true,
 		// Preserve the existing array access and constructor parameter conventions.
 		"noUncheckedIndexedAccess": false,

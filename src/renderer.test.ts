@@ -12,7 +12,7 @@ function buildData(): ProcessedData {
 	const entry: HeatmapEntry = {
 		date: '2024-01-03',
 		displayValue: '5 changes',
-		note: {} as HeatmapEntry['note'],
+		note: {} as unknown as HeatmapEntry['note'],
 		value: 5,
 	}
 

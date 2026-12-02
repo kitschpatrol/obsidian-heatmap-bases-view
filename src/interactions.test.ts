@@ -42,7 +42,7 @@ describe('interactions', () => {
 				{
 					date: '2024-01-15',
 					displayValue: '5 changes',
-					note: { path: 'notes/2024-01-15.md' } as HeatmapEntry['note'],
+					note: { path: 'notes/2024-01-15.md' } as unknown as HeatmapEntry['note'],
 					value: 5,
 				},
 			],
