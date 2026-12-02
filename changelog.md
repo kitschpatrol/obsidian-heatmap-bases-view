@@ -5,6 +5,21 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
+
+## [2.0.1] - 2026-12-02
+
+### Documentation
+
+- Update the README’s contribution guidance to link to the changelog, credit `chagent`, and simplify the wording on unsolicited pull requests.
+
+### Maintenance
+
+- Integrate `chagent` 0.8 into `pnpm release`, backfill the changelog, and upgrade the GitHub release-notes action to v3.
+- Upgrade Vitest and its V8 coverage provider to v5, jsdom to v31, and `@kitschpatrol/shared-config` to v8.15. Simplify local lint configuration and adapt test doubles to the updated lint rules ([#1](https://github.com/kitschpatrol/obsidian-heatmap-bases-view/pull/1)).
+- Update pnpm to 12.25.1 and remove stale minimum release age exemptions.
+- Update the pnpm setup action across CI, Fork Tender, release, and dependency-update workflows, and refresh the action that opens dependency-update pull requests.
+
 ## [2.0.0] - 2026-11-03
 
 ### Added
@@ -107,3 +122,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [1.0.5]: https://github.com/kitschpatrol/obsidian-heatmap-bases-view/compare/1.0.4...1.0.5
 [1.0.6]: https://github.com/kitschpatrol/obsidian-heatmap-bases-view/compare/1.0.5...1.0.6
 [2.0.0]: https://github.com/kitschpatrol/obsidian-heatmap-bases-view/compare/1.0.6...2.0.0
+[2.0.1]: https://github.com/kitschpatrol/obsidian-heatmap-bases-view/compare/2.0.0...2.0.1
