@@ -10,7 +10,6 @@ export default eslintConfig(
 				'no-unmodified-loop-condition': 'off',
 				'perfectionist/sort-classes': 'off',
 				// The inherited data model uses null and truthy defaults throughout.
-				'ts/no-restricted-types': 'off',
 				'ts/strict-boolean-expressions': 'off',
 				// Keep color conversion helpers beside their formulas.
 				'unicorn/consistent-function-scoping': 'off',
