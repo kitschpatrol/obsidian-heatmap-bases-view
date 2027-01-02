@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
 
+## [2.0.2] - 2027-01-01
+
+### Maintenance
+
+- Upgrade `chagent` to v0.11 and `@kitschpatrol/shared-config` to v8.16, and update jsdom, `chokidar`, and `tsx`. Remove a redundant ESLint override and adapt the empty-state warning icon to the new lint rules ([#2](https://github.com/kitschpatrol/obsidian-heatmap-bases-view/pull/2)).
+- Update pnpm to 12.31.0, migrate the ESLint 10 peer dependency exception to a `:peer` override, and remove the redundant build approval for `unrs-resolver`.
+- Update `actions/setup-node` to v7.2 across CI, Fork Tender, release, and dependency-update workflows. Refresh the actions for Fork Tender, release notes, publishing, repository metadata sync, and dependency-update pull requests.
+- Update the copyright year in `LICENSE` to 2027.
+
 ## [2.0.1] - 2026-12-02
 
 ### Documentation
@@ -123,3 +132,4 @@ Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschp
 [1.0.6]: https://github.com/kitschpatrol/obsidian-heatmap-bases-view/compare/1.0.5...1.0.6
 [2.0.0]: https://github.com/kitschpatrol/obsidian-heatmap-bases-view/compare/1.0.6...2.0.0
 [2.0.1]: https://github.com/kitschpatrol/obsidian-heatmap-bases-view/compare/2.0.0...2.0.1
+[2.0.2]: https://github.com/kitschpatrol/obsidian-heatmap-bases-view/compare/2.0.1...2.0.2
