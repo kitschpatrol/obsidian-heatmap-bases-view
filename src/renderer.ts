@@ -27,6 +27,9 @@ import {
 } from './date-utils'
 import { CELL_SIZE_VALUES } from './types'
 
+/** Icon shown in the empty state. */
+const WARNING_SIGN = '\u{26A0}'
+
 export type RenderOptions = {
 	cellSize: CellSizePreset
 	layoutDirection: LayoutDirection
@@ -205,7 +208,7 @@ export function createEmptyState(message: string, description: string): HTMLElem
 
 	const icon = document.createElement('div')
 	icon.className = 'heatmap-empty-state-icon'
-	icon.textContent = '\u{26A0}' // Warning symbol
+	icon.textContent = WARNING_SIGN
 	container.append(icon)
 
 	const title = document.createElement('div')
